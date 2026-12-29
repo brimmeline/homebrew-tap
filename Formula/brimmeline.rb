@@ -1,8 +1,8 @@
 class Brimmeline < Formula
   desc "Cognitive warm-up tool for the terminal"
   homepage "https://brimmeline.com"
-  url "https://github.com/brimmeline/brimmeline/releases/download/v0.5.0/brimmeline-cli-v0.5.0.zip"
-  sha256 "9ee17047e90474974f1bed27fe2d399026aae95d2cc15ee4506e0d80f5843a0b"
+  url "https://github.com/brimmeline/brimmeline/releases/download/v0.5.1/brimmeline-cli-v0.5.1.zip"
+  sha256 "d2563b628f517fa6bcefd09ecbe9b5754eacaf8875e94b569c5869265f0314a3"
   license "MIT"
 
   depends_on "node"
