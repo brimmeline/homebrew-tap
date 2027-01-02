@@ -1,8 +1,8 @@
 class Brimmeline < Formula
   desc "Cognitive warm-up tool for the terminal"
   homepage "https://brimmeline.com"
-  url "https://github.com/brimmeline/brimmeline/releases/download/v0.7.3/brimmeline-cli-v0.7.3.zip"
-  sha256 "424bbdb98d82ff55066a0aa356d162b37a0147317c374db961bbc7703319f81b"
+  url "https://github.com/brimmeline/brimmeline/releases/download/v0.8.0/brimmeline-cli-v0.8.0.zip"
+  sha256 "8ab19af46b2ef1ec13c302436353b3a016232a6e7651d2d029a65ab9a43d87a1"
   license "MIT"
 
   depends_on "node"
@@ -19,7 +19,7 @@ class Brimmeline < Formula
 
   test do
     assert_match version.to_s, shell_output("#{bin}/brimmeline --version")
-    assert_match "brimmeline #{version}", shell_output("#{bin}/brimmeline --help")
+    assert_match "BRIMMELINE #{version}", shell_output("#{bin}/brimmeline --help")
     assert_match "preset 0", shell_output("#{bin}/brimmeline --plate-demo=0 --no-color")
   end
 end
